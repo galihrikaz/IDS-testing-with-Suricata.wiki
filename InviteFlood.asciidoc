@@ -20,4 +20,4 @@ Setelah proses banjir selesai di server Suricata, periksa log dengan perintah be
 /var/log/suricata/fast.log
 
 
-
+![cc](https://user-images.githubusercontent.com/32896544/73463129-56a1bf00-43af-11ea-9bc7-a2b561644841.PNG)
