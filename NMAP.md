@@ -10,5 +10,8 @@ Memindai dalam mode verbose (-v), mengaktifkan deteksi OS, deteksi versi, pemind
 
 Setelah proses nmap selesai di server Suricata, periksa log dengan perintah berikut: tail -f /var/log/suricata/fast.log
 
+![c](https://user-images.githubusercontent.com/32896544/73464355-5d313600-43b1-11ea-9362-f58493e1ba64.PNG)
+![d](https://user-images.githubusercontent.com/32896544/73464356-5d313600-43b1-11ea-8aaf-5f577ca4526e.PNG)
+
 
 
