@@ -18,6 +18,6 @@ domain target (139.180.219.239) dan target banjir (139.180.219.239) menggunakan
 Setelah proses banjir selesai di server Suricata, periksa log dengan perintah berikut: tail -f 
 /var/log/suricata/fast.log
 
-![]((User(E:)/Kuliah/SemesterVII/Network Security/UAS NMAP/cc.PNG))
+![ss](https://user-images.githubusercontent.com/32896544/73463130-56a1bf00-43af-11ea-9dbe-dd24f1ab7426.PNG)
 
 
