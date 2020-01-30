@@ -19,4 +19,4 @@ Setelah proses banjir selesai di server Suricata, periksa log dengan perintah be
 /var/log/suricata/fast.log
 
 
-(https://user-images.githubusercontent.com/32896544/73463129-56a1bf00-43af-11ea-9bc7-a2b561644841.PNG)
+![f](https://user-images.githubusercontent.com/32896544/73465062-65d63c00-43b2-11ea-9936-9310a4c1392d.PNG)
