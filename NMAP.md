@@ -5,3 +5,10 @@ Nmap ("Network Mapper") adalah utilitas (lisensi) sumber gratis dan terbuka untu
 # NMAP Port Scanning
 Memindai dalam mode verbose (-v), mengaktifkan deteksi OS, deteksi versi, pemindaian skrip, dan traceroute (-A), dengan deteksi versi (-sV) terhadap IP target (139.180.219.239):
 
+![a](https://user-images.githubusercontent.com/32896544/73464353-5c989f80-43b1-11ea-8e7c-24c19666bc17.PNG)
+![b](https://user-images.githubusercontent.com/32896544/73464354-5c989f80-43b1-11ea-88f7-1abf1d011e2f.PNG)
+
+Setelah proses nmap selesai di server Suricata, periksa log dengan perintah berikut: tail -f /var/log/suricata/fast.log
+
+
+
